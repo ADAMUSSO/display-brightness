@@ -1,0 +1,10 @@
+{
+  "uuid": "display-brightness@adamusso",
+  "name": "Display Brightness",
+  "description": "One brightness slider per screen in Quick Settings: laptop backlight and external monitors over DDC/CI (ddcutil). Brightness keys control all screens.",
+  "shell-version": [
+    "50"
+  ],
+  "url": "https://github.com/ADAMUSSO/display-brightness",
+  "version-name": "1.0"
+}
